@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Lyra App',
-  description: 'Built with Next.js, TypeScript, Tailwind CSS, and shadcn/ui',
+  title: 'SecureCheck - Security & Compliance Review Platform',
+  description: 'Comprehensive security and compliance review platform for systematic assessments across SOC2, ISO 27001, GDPR, and HIPAA frameworks',
 }
 
 export default function RootLayout({
